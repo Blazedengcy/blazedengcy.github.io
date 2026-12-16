@@ -34,6 +34,12 @@ window.addEventListener('scroll', () => { if (!scrollQueued) { scrollQueued = tr
 updateActiveSection();
 
 const citations = {
+  routeup: `@article{deng2026routeup,
+  title={RouteUp: Routing-Aligned Upcycling of Diffusion Transformers into Mixture-of-Experts Models for Visual Generation},
+  author={Deng, Chengyan and Fei, Song and Han, Jianhong and Li, Wei and Song, Yushuai and Ding, Jin and Liu, Dingning and Ren, Haowei and Zhou, Xue and Hu, Jie and others},
+  journal={arXiv preprint arXiv:2612.08704},
+  year={2026}
+}`,
   gtasr: `@article{deng2026joint,
   title   = {Joint geometric and trajectory consistency learning for one-step real-world super-resolution},
   author  = {Deng, Chengyan and Chen, Zhangquan and Yu, Li and Zhang, Kai and Zhou, Xue and Zhang, Wang},
